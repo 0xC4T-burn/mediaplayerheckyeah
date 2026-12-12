@@ -1,19 +1,17 @@
-# 🎵 MEDIAPLAYERHECKYEAH
+# MEDIAPLAYERHECKYEAH
 
 A lightweight Python audio player built with `pygame`, `tkinter`, and `customtkinter`.
 
 ---
 
-## 🚀 Features
+## features
 
-- Simple and minimal interface
 - Load and play `.mp3` files
-- Built with Python and open-source libraries
 - Available as standalone `.exe` (no Python required)
 
 ---
 
-## 🛠️ Installation Options
+## Installation Options
 
 ### Option 1: Run from source (for developers)
 
@@ -29,14 +27,14 @@ A lightweight Python audio player built with `pygame`, `tkinter`, and `customtki
 
 ---
 
-## ⌨️ Key controlls
+## Key controlls
 
 - Space -> toggle play/pause
 - Right arrow / Left arrow -> Forward audio time / Rewind audio time
 - Ctrl + q -> Close application
 
 ---
-## 🎈 Features comming soon
+## Features comming soon
 
 - [x] Progress bar
 - [x] Search for files in a directory
